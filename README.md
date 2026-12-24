@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/great_kestrel_7448), commi
 |---|---|---|---|
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-13 |
 | [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-11-13 |
-| [Unmatched Deploy Services](./practice/spark/unmatched-deploy-services) | Spark | Medium | 2026-11-13 |
+| [Suspiciously Quiet](./practice/spark/suspiciously-quiet) | Spark | Medium | 2026-11-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-11-03 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-11-02 |
 
